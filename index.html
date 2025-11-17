@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>CV Builder</h1>
+    <div class="container">
+        <form id="cv-form">
+            <h2>Enter Your Details</h2>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" required>
+
+            <label for="summary">Professional Summary:</label>
+            <textarea id="summary" rows="4"></textarea>
+
+            <label for="experience">Work Experience:</label>
+            <textarea id="experience" rows="6"
+                placeholder="List your jobs, (i.e. Job Title at Company (Dates) - Description)"></textarea>
+
+            <label for="education">Education:</label>
+            <textarea id="education" rows="4" placeholder="Degree, Institution, Year"></textarea>
+
+            <label for="skills">Skills:</label>
+            <textarea id="skills" rows="3" placeholder="Comma-separated, e.g., JavaScript, HTML, CSS"></textarea>
+
+            <button type="button" id="generate-btn">Generate CV</button>
+        </form>
+
+        <div id="cv-preview" class="cv-preview">
+            <h2>Your CV Preview</h2>
+            <div id="cv-content"></div>
+            <button id="download-btn" style="display:none;">Download as PDF</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
